@@ -6,7 +6,7 @@
       "shop": "Abbots Quay First Floo",
       "area": "Not a shop sensor",
       "mapped": false,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "offlineNotified": true,
       "firstAlertAt": null,
       "lastAlertAt": null,
@@ -16,10 +16,6 @@
     "35:C0:3F:9D:09:12:6C:A8": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.1
@@ -415,15 +411,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.7
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.5
         ]
       ],
       "shop": "Billinge - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.7,
-      "humidity": 46.7,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.5,
+      "humidity": 46.6,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.5,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -482,6 +482,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.7
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.5
           ]
         ]
       }
@@ -489,10 +493,6 @@
     "50:10:3F:9D:09:03:04:F1": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21.2
@@ -888,15 +888,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.1
         ]
       ],
       "shop": "Fred Street - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 20.2,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 20.1,
       "humidity": 43.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.5,
       "since": "2026-12-01T22:52:49.247Z",
       "firstAlertAt": null,
@@ -955,6 +959,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.1
           ]
         ]
       }
@@ -962,10 +970,6 @@
     "76:46:3F:9D:09:13:24:D6": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.9
@@ -1361,15 +1365,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.9
         ]
       ],
       "shop": "Albert Road - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 20.9,
       "humidity": 48.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.4,
       "since": "2026-12-02T19:10:56.329Z",
       "firstAlertAt": null,
@@ -1426,6 +1434,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.9
           ]
         ]
       }
@@ -1433,10 +1445,6 @@
     "31:A0:3F:9D:09:13:54:E6": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20
@@ -1832,12 +1840,16 @@
         [
           "2026-12-03T00:41:20.205Z",
           19
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19
         ]
       ],
       "shop": "Bootle - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "offlineNotified": false,
       "firstAlertAt": null,
       "lastAlertAt": null,
@@ -1845,7 +1857,7 @@
       "alerts": 0,
       "tempC": 19,
       "humidity": 42.7,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.7,
       "since": "2026-12-01T08:06:53.921Z",
       "outChecks": 0,
@@ -1898,6 +1910,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19
           ]
         ]
       }
@@ -1905,10 +1921,6 @@
     "34:C0:3F:9D:09:02:E8:DE": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          23.4
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           23.4
@@ -2304,15 +2316,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           22.6
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          22.6
         ]
       ],
       "shop": "Wifi Thermometer",
       "area": "Not a shop sensor",
       "mapped": false,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 22.6,
       "humidity": 42.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 24.2,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -2369,6 +2385,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             22.6
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            22.6
           ]
         ]
       }
@@ -2376,10 +2396,6 @@
     "37:D8:3F:9D:09:11:FC:EC": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.8
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.8
@@ -2775,15 +2791,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.2
         ]
       ],
       "shop": "Hunts Cross - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 19.2,
       "humidity": 49.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -2841,6 +2861,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.2
           ]
         ]
       }
@@ -2848,10 +2872,6 @@
     "CA:20:3F:9D:09:12:B1:1C": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.5
@@ -3247,15 +3267,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.4
         ]
       ],
       "shop": "Ormskirk - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 17.4,
       "humidity": 54,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -3263,7 +3287,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T23:41:18.337Z",
-      "outChecks": 5,
+      "outChecks": 6,
       "urgentAt": null,
       "lastAlertTemp": 15.6,
       "night": {
@@ -3313,6 +3337,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.4
           ]
         ]
       }
@@ -3320,10 +3348,6 @@
     "1A:77:3F:9D:09:13:48:8A": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.6
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.6
@@ -3719,15 +3743,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.6
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.6
         ]
       ],
       "shop": "Claughton - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 19.6,
       "humidity": 46.4,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.5,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -3785,6 +3813,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.6
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.6
           ]
         ]
       }
@@ -3792,10 +3824,6 @@
     "27:28:3F:9D:08:E3:C8:AF": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19
@@ -4191,15 +4219,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.3
         ]
       ],
       "shop": "West Kirby - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.5,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.3,
       "humidity": 50.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.2,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -4258,6 +4290,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.3
           ]
         ]
       }
@@ -4669,7 +4705,7 @@
       "shop": "Bromborough - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 16,
       "humidity": 49.1,
       "lastReadingAt": "2026-11-27T07:43:32.760Z",
@@ -4859,10 +4895,6 @@
     "AA:5E:3F:9D:09:10:A8:64": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21
@@ -5258,15 +5290,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.7
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.5
         ]
       ],
       "shop": "UpHolland - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 20.7,
-      "humidity": 43.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 20.5,
+      "humidity": 43.7,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -5325,6 +5361,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.7
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.5
           ]
         ]
       }
@@ -5332,10 +5372,6 @@
     "FB:CD:3F:9D:09:11:C4:56": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.4
@@ -5731,15 +5767,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           16.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          16.3
         ]
       ],
       "shop": "Sale Carpets - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 16.5,
-      "humidity": 48.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 16.3,
+      "humidity": 48.4,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.2,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -5747,7 +5787,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T23:26:18.919Z",
-      "outChecks": 6,
+      "outChecks": 7,
       "urgentAt": null,
       "lastAlertTemp": 14.3,
       "warnedAt": null,
@@ -5798,6 +5838,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             16.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            16.3
           ]
         ]
       }
@@ -5805,10 +5849,6 @@
     "11:56:3F:9D:08:F2:C0:FC": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.1
@@ -6204,15 +6244,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           16.8
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          16.5
         ]
       ],
       "shop": "Eastham - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 16.8,
-      "humidity": 53.7,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 16.5,
+      "humidity": 53.6,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 18.8,
       "since": "2026-12-02T22:56:18.618Z",
       "firstAlertAt": null,
@@ -6220,7 +6264,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "offlineNotified": false,
-      "outChecks": 8,
+      "outChecks": 9,
       "urgentAt": null,
       "lastAlertTemp": 16.7,
       "warnedAt": null,
@@ -6271,6 +6315,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             16.8
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            16.5
           ]
         ]
       }
@@ -6278,10 +6326,6 @@
     "69:A1:3F:9D:08:E2:BC:C8": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21
@@ -6677,15 +6721,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.3
         ]
       ],
       "shop": "Cheetham Hill - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.5,
-      "humidity": 42.1,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.3,
+      "humidity": 42.2,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.9,
       "since": "2026-12-01T23:07:49.499Z",
       "firstAlertAt": null,
@@ -6743,6 +6791,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.3
           ]
         ]
       }
@@ -6750,10 +6802,6 @@
     "89:77:3F:9D:08:E2:68:99": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.5
@@ -7149,15 +7197,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.1
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          16.7
         ]
       ],
       "shop": "Crumpsall - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 17.1,
-      "humidity": 43.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 16.7,
+      "humidity": 44,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.2,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -7165,7 +7217,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T23:56:18.511Z",
-      "outChecks": 4,
+      "outChecks": 5,
       "urgentAt": null,
       "lastAlertTemp": 17.7,
       "warnedAt": null,
@@ -7216,6 +7268,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.1
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            16.7
           ]
         ]
       }
@@ -7223,10 +7279,6 @@
     "D3:40:3F:9D:08:F2:C4:18": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.7
@@ -7622,15 +7674,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.8
         ]
       ],
       "shop": "Fearnhead - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.9,
-      "humidity": 53.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.8,
+      "humidity": 53.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -7689,6 +7745,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.8
           ]
         ]
       }
@@ -7696,10 +7756,6 @@
     "13:BA:3F:9D:08:F2:68:51": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19
@@ -8095,15 +8151,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.1
         ]
       ],
       "shop": "Heywood - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.2,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.1,
       "humidity": 51.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -8162,6 +8222,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.1
           ]
         ]
       }
@@ -8169,10 +8233,6 @@
     "FE:DB:3F:9D:08:E2:A0:3B": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18
@@ -8568,15 +8628,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           15.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          15.8
         ]
       ],
       "shop": "Rainford - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 15.9,
-      "humidity": 55.4,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 15.8,
+      "humidity": 55.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 18,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -8584,7 +8648,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T22:11:18.946Z",
-      "outChecks": 11,
+      "outChecks": 12,
       "urgentAt": null,
       "lastAlertTemp": 16.2,
       "night": {
@@ -8634,17 +8698,17 @@
           [
             "2026-12-03T00:41:20.205Z",
             15.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            15.8
           ]
         ]
       }
     },
     "5D:B2:3F:9D:09:02:F8:9F": {
-      "status": "ok",
+      "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.4
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.2
@@ -9040,24 +9104,28 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.1
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.8
         ]
       ],
       "shop": "Sale Moor - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.1,
-      "humidity": 41.7,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 17.8,
+      "humidity": 41.8,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.7,
-      "since": "2026-12-02T09:25:14.077Z",
+      "since": "2026-12-03T00:56:19.872Z",
       "firstAlertAt": null,
       "lastAlertAt": null,
       "escalatedAt": null,
       "alerts": 0,
       "offlineNotified": false,
       "urgentAt": null,
-      "outChecks": 0,
+      "outChecks": 1,
       "lastAlertTemp": 17.8,
       "night": {
         "closedAt": "2026-12-02T22:11:18.946Z",
@@ -9106,6 +9174,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.1
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.8
           ]
         ]
       }
@@ -9113,10 +9185,6 @@
     "0F:64:3F:9D:08:E3:34:32": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           17.8
@@ -9512,15 +9580,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           15.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          15.3
         ]
       ],
       "shop": "Northgate - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 15.4,
-      "humidity": 48.7,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 15.3,
+      "humidity": 48.8,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 18.9,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -9528,7 +9600,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T22:41:18.965Z",
-      "outChecks": 9,
+      "outChecks": 10,
       "urgentAt": null,
       "lastAlertTemp": 17.9,
       "night": {
@@ -9578,6 +9650,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             15.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            15.3
           ]
         ]
       }
@@ -9585,10 +9661,6 @@
     "96:6B:3F:9D:09:12:AC:37": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.6
@@ -9984,15 +10056,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.6
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.4
         ]
       ],
       "shop": "Lancs Road - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.6,
-      "humidity": 50.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.4,
+      "humidity": 50.4,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -10051,6 +10127,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.6
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.4
           ]
         ]
       }
@@ -10058,10 +10138,6 @@
     "DF:8D:3F:9D:09:12:88:0C": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.1
@@ -10457,15 +10533,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.2
         ]
       ],
       "shop": "Birkdale - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.5,
-      "humidity": 47.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.2,
+      "humidity": 47.3,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -10523,6 +10603,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.2
           ]
         ]
       }
@@ -10530,10 +10614,6 @@
     "D9:04:3F:9D:09:11:CD:0C": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.9
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.9
@@ -10929,15 +11009,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.3
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.3
         ]
       ],
       "shop": "Greasby - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 18.3,
       "humidity": 49.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.7,
       "since": "2026-12-02T10:25:13.307Z",
       "firstAlertAt": null,
@@ -10996,6 +11080,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.3
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.3
           ]
         ]
       }
@@ -11003,10 +11091,6 @@
     "8B:55:3F:9D:08:E3:A0:80": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          22.6
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           22.4
@@ -11402,15 +11486,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           21.7
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          21.6
         ]
       ],
       "shop": "Woodchurch - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 21.7,
-      "humidity": 50,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 21.6,
+      "humidity": 49.9,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.4,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -11469,17 +11557,17 @@
           [
             "2026-12-03T00:41:20.205Z",
             21.7
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            21.6
           ]
         ]
       }
     },
     "0A:9B:3F:9D:08:F2:AD:17": {
-      "status": "ok",
+      "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.8
@@ -11875,23 +11963,27 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.1
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.8
         ]
       ],
       "shop": "Borough Road - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.1,
-      "humidity": 44.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 17.8,
+      "humidity": 44.4,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.1,
-      "since": "2026-12-01T22:52:49.247Z",
+      "since": "2026-12-03T00:56:19.872Z",
       "firstAlertAt": null,
       "lastAlertAt": null,
       "escalatedAt": null,
       "alerts": 0,
       "offlineNotified": false,
-      "outChecks": 0,
+      "outChecks": 1,
       "urgentAt": null,
       "lastAlertTemp": 23.1,
       "night": {
@@ -11941,6 +12033,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.1
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.8
           ]
         ]
       }
@@ -11948,10 +12044,6 @@
     "5A:00:3F:9D:09:10:E1:1A": {
       "status": "hot",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          25.4
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           25.4
@@ -12347,15 +12439,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           24.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          24.5
         ]
       ],
       "shop": "Wilmslow Road - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 24.5,
       "humidity": 37.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 26.3,
       "since": "2026-12-01T22:22:50.191Z",
       "firstAlertAt": null,
@@ -12363,7 +12459,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "offlineNotified": false,
-      "outChecks": 145,
+      "outChecks": 146,
       "urgentAt": null,
       "night": {
         "closedAt": "2026-12-02T22:11:18.946Z",
@@ -12412,6 +12508,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             24.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            24.5
           ]
         ]
       }
@@ -12419,10 +12519,6 @@
     "66:AE:1B:7D:D8:D1:0C:19": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.9
@@ -12818,15 +12914,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.3
         ]
       ],
       "shop": "Great Moor - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.5,
-      "humidity": 40.6,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.3,
+      "humidity": 40.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -12885,17 +12985,17 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.3
           ]
         ]
       }
     },
     "4D:68:18:1F:68:20:8C:4F": {
-      "status": "ok",
+      "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.9
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.9
@@ -13291,23 +13391,27 @@
         [
           "2026-12-03T00:41:20.205Z",
           18
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.9
         ]
       ],
       "shop": "Droylsden - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 17.9,
       "humidity": 43.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.7,
       "offlineNotified": false,
       "firstAlertAt": null,
       "lastAlertAt": null,
       "escalatedAt": null,
       "alerts": 0,
-      "since": "2026-12-01T13:22:10.843Z",
-      "outChecks": 0,
+      "since": "2026-12-03T00:56:19.872Z",
+      "outChecks": 1,
       "urgentAt": null,
       "lastAlertTemp": 23.3,
       "warnedAt": null,
@@ -13358,6 +13462,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.9
           ]
         ]
       }
@@ -13365,10 +13473,6 @@
     "1C:80:1B:7D:D8:D0:D5:09": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.8
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.7
@@ -13764,15 +13868,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.9
         ]
       ],
       "shop": "Stalybridge - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 20,
-      "humidity": 42.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.9,
+      "humidity": 42.3,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.4,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -13831,6 +13939,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.9
           ]
         ]
       }
@@ -13838,10 +13950,6 @@
     "E3:5E:1B:7D:D8:D1:08:24": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          22.6
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           22.5
@@ -14237,15 +14345,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           21.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          21.9
         ]
       ],
       "shop": "Longsight - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 21.9,
-      "humidity": 42.4,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "humidity": 42.3,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 23.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -14302,6 +14414,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             21.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            21.9
           ]
         ]
       }
@@ -14309,10 +14425,6 @@
     "94:72:18:1F:68:12:DC:96": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.1
@@ -14708,15 +14820,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.2
         ]
       ],
       "shop": "New Ferry - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 18.2,
       "humidity": 50.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.9,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -14775,6 +14891,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.2
           ]
         ]
       }
@@ -14782,10 +14902,6 @@
     "35:04:1B:7D:D8:D2:70:CE": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.5
@@ -15181,15 +15297,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.4
         ]
       ],
       "shop": "Rossmore - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.9,
-      "humidity": 51.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.4,
+      "humidity": 50.9,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.7,
       "since": "2026-12-01T21:52:49.505Z",
       "firstAlertAt": null,
@@ -15247,6 +15367,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.4
           ]
         ]
       }
@@ -15254,10 +15378,6 @@
     "39:91:18:1F:68:11:70:70": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          22.4
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           22.3
@@ -15653,15 +15773,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           21.1
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.9
         ]
       ],
       "shop": "Lord Street - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 21.1,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 20.9,
       "humidity": 38.1,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.9,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -15720,6 +15844,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             21.1
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.9
           ]
         ]
       }
@@ -15727,10 +15855,6 @@
     "96:68:1B:7D:D8:D2:F5:0C": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          17.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           17.3
@@ -16074,15 +16198,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.2
         ]
       ],
       "shop": "Strand - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 17.2,
       "humidity": 53.1,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.9,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -16090,7 +16218,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-03T00:26:19.299Z",
-      "outChecks": 2,
+      "outChecks": 3,
       "urgentAt": null,
       "lastAlertTemp": 17.3,
       "night": {
@@ -16140,6 +16268,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.2
           ]
         ]
       }
@@ -16147,10 +16279,6 @@
     "6D:B4:18:1F:68:62:CD:10": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.6
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.6
@@ -16546,15 +16674,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.6
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.6
         ]
       ],
       "shop": "Hunts Cross - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 18.6,
       "humidity": 50.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -16613,6 +16745,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.6
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.6
           ]
         ]
       }
@@ -16620,10 +16756,6 @@
     "7B:B9:18:1F:68:62:39:11": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.7
@@ -17019,15 +17151,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           21
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          21
         ]
       ],
       "shop": "Albert Road - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 21,
       "humidity": 51.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.2,
       "since": "2026-12-02T18:10:56.381Z",
       "firstAlertAt": null,
@@ -17084,6 +17220,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             21
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            21
           ]
         ]
       }
@@ -17091,10 +17231,6 @@
     "5A:CE:18:1F:68:62:14:1D": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.6
@@ -17490,15 +17626,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.2
         ]
       ],
       "shop": "Fred Street - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 20.2,
-      "humidity": 48,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "humidity": 47.9,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.5,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -17557,6 +17697,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.2
           ]
         ]
       }
@@ -17564,10 +17708,6 @@
     "67:20:18:1F:68:62:C4:C1": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          17.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           17.3
@@ -17963,15 +18103,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.2
         ]
       ],
       "shop": "Strand - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 17.2,
       "humidity": 52.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -17979,7 +18123,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T23:41:18.337Z",
-      "outChecks": 5,
+      "outChecks": 6,
       "urgentAt": null,
       "lastAlertTemp": 16.8,
       "night": {
@@ -18029,6 +18173,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.2
           ]
         ]
       }
@@ -18036,10 +18184,6 @@
     "52:5A:18:1F:68:62:C4:B6": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.7
@@ -18387,20 +18531,24 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.8
         ]
       ],
       "shop": "Bootle - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "offlineNotified": false,
       "firstAlertAt": null,
       "lastAlertAt": null,
       "escalatedAt": null,
       "alerts": 0,
-      "tempC": 19.5,
-      "humidity": 45.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "tempC": 18.8,
+      "humidity": 43.9,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22,
       "since": "2026-12-02T18:55:56.863Z",
       "outChecks": 0,
@@ -18454,6 +18602,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.8
           ]
         ]
       }
@@ -18461,10 +18613,6 @@
     "96:C8:18:1F:68:62:64:55": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.9
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.7
@@ -18860,15 +19008,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.4
         ]
       ],
       "shop": "Ormskirk - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 18.4,
-      "humidity": 54.1,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "humidity": 54,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -18926,6 +19078,10 @@
           ],
           [
             "2026-12-03T00:41:20.205Z",
+            18.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
             18.4
           ]
         ]
@@ -19342,7 +19498,7 @@
       "shop": "New Ferry - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 17.1,
       "humidity": 45.7,
       "lastReadingAt": "2026-11-29T09:02:30.656Z",
@@ -19560,10 +19716,6 @@
     "62:98:18:1F:68:62:44:53": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20
@@ -19959,15 +20111,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.3
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.1
         ]
       ],
       "shop": "Bromborough - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.3,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.1,
       "humidity": 50.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -20026,6 +20182,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.3
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.1
           ]
         ]
       }
@@ -20033,10 +20193,6 @@
     "CD:5D:18:1F:68:63:5C:6C": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.2
@@ -20432,15 +20588,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.7
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.6
         ]
       ],
       "shop": "Rainford - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.7,
-      "humidity": 47.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.6,
+      "humidity": 47.2,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -20499,6 +20659,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.7
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.6
           ]
         ]
       }
@@ -20506,10 +20670,6 @@
     "92:E0:18:1F:68:62:28:D5": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.6
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.6
@@ -20853,15 +21013,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.4
         ]
       ],
       "shop": "Billinge - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 20.4,
       "humidity": 46.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.9,
       "since": "2026-12-02T19:40:56.827Z",
       "firstAlertAt": null,
@@ -20920,6 +21084,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.4
           ]
         ]
       }
@@ -20927,10 +21095,6 @@
     "5E:D4:18:1F:68:62:FC:FA": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.7
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21.7
@@ -21326,15 +21490,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           21.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.9
         ]
       ],
       "shop": "Westbrook - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 21.2,
-      "humidity": 43.6,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 20.9,
+      "humidity": 42.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.5,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -21393,6 +21561,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             21.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.9
           ]
         ]
       }
@@ -21400,10 +21572,6 @@
     "6C:22:18:1F:68:61:E8:BF": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.9
@@ -21799,15 +21967,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.5
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.4
         ]
       ],
       "shop": "Sale Carpets - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 17.5,
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 17.4,
       "humidity": 48.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.3,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -21815,7 +21987,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-03T00:11:18.370Z",
-      "outChecks": 3,
+      "outChecks": 4,
       "urgentAt": null,
       "lastAlertTemp": 14.4,
       "warnedAt": null,
@@ -21866,6 +22038,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.5
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.4
           ]
         ]
       }
@@ -21873,10 +22049,6 @@
     "E1:70:18:1F:68:62:18:B6": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21.4
@@ -22272,15 +22444,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.1
         ]
       ],
       "shop": "Sale Moor - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 20.2,
-      "humidity": 39.6,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 20.1,
+      "humidity": 39.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -22339,6 +22515,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.1
           ]
         ]
       }
@@ -22346,10 +22526,6 @@
     "99:04:18:1F:68:63:98:65": {
       "status": "hot",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          24.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           24.1
@@ -22745,15 +22921,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           24.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          24.2
         ]
       ],
       "shop": "Wilmslow Road - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 24.2,
       "humidity": 38.6,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 25.3,
       "since": "2026-12-02T00:24:54.334Z",
       "firstAlertAt": null,
@@ -22761,7 +22941,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "offlineNotified": false,
-      "outChecks": 61,
+      "outChecks": 62,
       "urgentAt": null,
       "night": {
         "closedAt": "2026-12-02T22:11:18.946Z",
@@ -22810,6 +22990,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             24.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            24.2
           ]
         ]
       }
@@ -22817,10 +23001,6 @@
     "39:40:18:1F:68:63:14:7A": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.4
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.3
@@ -23216,15 +23396,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.1
         ]
       ],
       "shop": "Heywood - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 18.2,
-      "humidity": 50.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.1,
+      "humidity": 50.6,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.4,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -23283,6 +23467,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.1
           ]
         ]
       }
@@ -23290,10 +23478,6 @@
     "9E:98:18:1F:68:81:E0:D6": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          19.9
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.8
@@ -23689,15 +23873,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           16.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          16.7
         ]
       ],
       "shop": "Stalybridge - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 16.9,
-      "humidity": 51.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 16.7,
+      "humidity": 52,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.2,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -23705,7 +23893,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T23:41:18.337Z",
-      "outChecks": 5,
+      "outChecks": 6,
       "urgentAt": null,
       "lastAlertTemp": 17.2,
       "warnedAt": null,
@@ -23756,6 +23944,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             16.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            16.7
           ]
         ]
       }
@@ -23763,10 +23955,6 @@
     "40:52:18:1F:68:62:ED:14": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.1
@@ -24162,15 +24350,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.2
         ]
       ],
       "shop": "Lancs Road - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 19.2,
       "humidity": 52.1,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.3,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -24228,6 +24420,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.2
           ]
         ]
       }
@@ -24235,10 +24431,6 @@
     "64:90:18:1F:68:61:68:87": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20
@@ -24634,15 +24826,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.4
         ]
       ],
       "shop": "Orchard Street - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 20.4,
       "humidity": 44.6,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.3,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -24701,6 +24897,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.4
           ]
         ]
       }
@@ -24708,10 +24908,6 @@
     "49:A4:18:1F:68:62:44:08": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           19.9
@@ -25107,15 +25303,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.1
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19
         ]
       ],
       "shop": "Claughton - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.1,
-      "humidity": 50.3,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19,
+      "humidity": 50,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.7,
       "since": "2026-12-02T20:10:57.058Z",
       "firstAlertAt": null,
@@ -25174,6 +25374,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.1
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19
           ]
         ]
       }
@@ -25181,10 +25385,6 @@
     "87:ED:18:1F:68:61:74:52": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          23
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           22.9
@@ -25580,15 +25780,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           22.2
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          22.2
         ]
       ],
       "shop": "Woodchurch - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 22.2,
       "humidity": 49.4,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -25647,6 +25851,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             22.2
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            22.2
           ]
         ]
       }
@@ -25654,10 +25862,6 @@
     "27:2B:18:1F:68:71:18:20": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.9
@@ -26053,15 +26257,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.6
         ]
       ],
       "shop": "Borough Road - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.9,
-      "humidity": 43.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.6,
+      "humidity": 43.1,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -26120,6 +26328,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.6
           ]
         ]
       }
@@ -26127,10 +26339,6 @@
     "16:4D:18:1F:68:62:F4:40": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.3
@@ -26526,15 +26734,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           16.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          16.7
         ]
       ],
       "shop": "Northgate - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 16.9,
-      "humidity": 47.4,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 16.7,
+      "humidity": 47.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -26542,7 +26754,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T23:26:18.919Z",
-      "outChecks": 6,
+      "outChecks": 7,
       "urgentAt": null,
       "lastAlertTemp": 17.6,
       "warnedAt": null,
@@ -26593,6 +26805,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             16.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            16.7
           ]
         ]
       }
@@ -26731,15 +26947,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           15.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          15.8
         ]
       ],
       "shop": "Great Moor - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 15.9,
-      "humidity": 44.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 15.8,
+      "humidity": 44.2,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 18,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -26747,7 +26967,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-02T22:11:18.946Z",
-      "outChecks": 11,
+      "outChecks": 12,
       "night": {
         "closedAt": "2026-12-02T22:11:18.946Z",
         "closeTemp": 18,
@@ -26795,6 +27015,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             15.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            15.8
           ]
         ]
       },
@@ -26806,7 +27030,7 @@
       "shop": "West Kirby - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "offlineNotified": true,
       "firstAlertAt": null,
       "lastAlertAt": null,
@@ -26816,10 +27040,6 @@
     "F9:87:18:1F:68:61:80:88": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21.1
@@ -27215,15 +27435,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.8
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.8
         ]
       ],
       "shop": "Greasby - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 19.8,
       "humidity": 49.4,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.2,
       "since": "2026-12-02T21:26:18.665Z",
       "firstAlertAt": null,
@@ -27282,6 +27506,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.8
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.8
           ]
         ]
       }
@@ -27289,10 +27517,6 @@
     "09:27:18:1F:68:62:95:12": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          23.2
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           23.2
@@ -27688,20 +27912,24 @@
         [
           "2026-12-03T00:41:20.205Z",
           22.3
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          22.2
         ]
       ],
       "shop": "Lord Street - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "offlineNotified": false,
       "firstAlertAt": null,
       "lastAlertAt": null,
       "escalatedAt": null,
       "alerts": 0,
-      "tempC": 22.3,
+      "tempC": 22.2,
       "humidity": 36.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "outChecks": 0,
       "lastOpenTemp": 23.3,
       "since": "2026-12-02T23:56:18.511Z",
@@ -27755,6 +27983,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             22.3
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            22.2
           ]
         ]
       }
@@ -27762,10 +27994,6 @@
     "39:37:18:1F:68:62:BC:7A": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.1
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.1
@@ -28161,15 +28389,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.9
         ]
       ],
       "shop": "Cheetham Hill - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19,
-      "humidity": 45.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 18.9,
+      "humidity": 45.1,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -28228,6 +28460,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.9
           ]
         ]
       }
@@ -28235,10 +28471,6 @@
     "17:D9:18:1F:68:61:90:A7": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21.2
@@ -28634,15 +28866,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.7
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.4
         ]
       ],
       "shop": "Crumpsall - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 19.7,
-      "humidity": 37.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 19.4,
+      "humidity": 38,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 24.6,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -28701,6 +28937,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.7
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.4
           ]
         ]
       }
@@ -28708,10 +28948,6 @@
     "99:00:18:1F:68:63:1C:F4": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.8
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.8
@@ -29055,15 +29291,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           19.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          19.4
         ]
       ],
       "shop": "Rossmore - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 19.4,
       "humidity": 48.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 20.8,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -29122,6 +29362,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             19.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            19.4
           ]
         ]
       }
@@ -29129,10 +29373,6 @@
     "48:54:18:1F:68:63:0C:DC": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          22.9
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           22.9
@@ -29528,15 +29768,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           22.3
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          22.3
         ]
       ],
       "shop": "Longsight - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 22.3,
-      "humidity": 42.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "humidity": 42.4,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.4,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -29593,6 +29837,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             22.3
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            22.3
           ]
         ]
       }
@@ -29600,10 +29848,6 @@
     "9B:E0:18:1F:68:62:F4:51": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.8
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.8
@@ -29991,15 +30235,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.2
         ]
       ],
       "shop": "Eastham - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 20.4,
-      "humidity": 43.2,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 20.2,
+      "humidity": 42.9,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22.2,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -30058,6 +30306,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.2
           ]
         ]
       }
@@ -30065,10 +30317,6 @@
     "B3:8D:18:1F:68:62:4C:BA": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          20.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           20.4
@@ -30464,15 +30712,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.8
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.5
         ]
       ],
       "shop": "Droylsden - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 17.8,
-      "humidity": 41.5,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 17.5,
+      "humidity": 41.7,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 22,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -30480,7 +30732,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-03T00:41:20.205Z",
-      "outChecks": 1,
+      "outChecks": 2,
       "urgentAt": null,
       "lastAlertTemp": 23.3,
       "warnedAt": null,
@@ -30531,6 +30783,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.8
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.5
           ]
         ]
       }
@@ -30942,7 +31198,7 @@
       "shop": "Orchard Street - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 19.3,
       "humidity": 50.2,
       "lastReadingAt": "2026-11-30T20:50:54.467Z",
@@ -30961,10 +31217,6 @@
     "76:2A:3F:9D:08:E3:4C:87": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.6
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.6
@@ -31360,15 +31612,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           17.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          17.7
         ]
       ],
       "shop": "Birkdale - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 17.9,
-      "humidity": 52.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 17.7,
+      "humidity": 52.7,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.5,
       "since": "2026-12-03T00:41:20.205Z",
       "firstAlertAt": null,
@@ -31376,7 +31632,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "offlineNotified": false,
-      "outChecks": 1,
+      "outChecks": 2,
       "urgentAt": null,
       "lastAlertTemp": 17.7,
       "warnedAt": null,
@@ -31427,6 +31683,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             17.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            17.7
           ]
         ]
       }
@@ -31434,10 +31694,6 @@
     "E5:74:18:1F:68:63:0C:E7": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.8
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.8
@@ -31833,15 +32089,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           18.7
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          18.7
         ]
       ],
       "shop": "Fearnhead - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 18.7,
       "humidity": 56.7,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 19.9,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -31899,6 +32159,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             18.7
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            18.7
           ]
         ]
       }
@@ -31909,7 +32173,7 @@
       "shop": "Westbrook - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "offlineNotified": true,
       "firstAlertAt": null,
       "lastAlertAt": null,
@@ -31919,10 +32183,6 @@
     "91:19:18:1F:68:22:D0:90": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          21.9
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           21.9
@@ -32318,15 +32578,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           20.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          20.4
         ]
       ],
       "shop": "Garston - Customer area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 20.4,
       "humidity": 43.9,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 21.9,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -32385,6 +32649,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             20.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            20.4
           ]
         ]
       }
@@ -32392,10 +32660,6 @@
     "C3:18:18:CE:B9:71:88:F0": {
       "status": "ok",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          23.5
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           23.4
@@ -32791,15 +33055,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           22.4
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          22.4
         ]
       ],
       "shop": "Garston - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
       "tempC": 22.4,
-      "humidity": 39.6,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "humidity": 39.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 23.1,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -32858,6 +33126,10 @@
           [
             "2026-12-03T00:41:20.205Z",
             22.4
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            22.4
           ]
         ]
       }
@@ -32865,10 +33137,6 @@
     "41:2D:18:CE:B9:71:21:04": {
       "status": "cold",
       "history": [
-        [
-          "2026-12-02T00:54:55.155Z",
-          18.3
-        ],
         [
           "2026-12-02T01:09:55.256Z",
           18.1
@@ -33264,15 +33532,19 @@
         [
           "2026-12-03T00:41:20.205Z",
           15.9
+        ],
+        [
+          "2026-12-03T00:56:19.872Z",
+          15.6
         ]
       ],
       "shop": "UpHolland - Staff area",
       "area": "Shops",
       "mapped": true,
-      "checkedAt": "2026-12-03T00:41:20.205Z",
-      "tempC": 15.9,
-      "humidity": 47.8,
-      "lastReadingAt": "2026-12-03T00:41:20.205Z",
+      "checkedAt": "2026-12-03T00:56:19.872Z",
+      "tempC": 15.6,
+      "humidity": 48.5,
+      "lastReadingAt": "2026-12-03T00:56:19.872Z",
       "lastOpenTemp": 17.7,
       "offlineNotified": false,
       "firstAlertAt": null,
@@ -33280,7 +33552,7 @@
       "escalatedAt": null,
       "alerts": 0,
       "since": "2026-12-03T00:11:18.370Z",
-      "outChecks": 8,
+      "outChecks": 9,
       "urgentAt": null,
       "lastAlertTemp": 17.7,
       "night": {
@@ -33330,12 +33602,16 @@
           [
             "2026-12-03T00:41:20.205Z",
             15.9
+          ],
+          [
+            "2026-12-03T00:56:19.872Z",
+            15.6
           ]
         ]
       }
     }
   },
-  "updatedAt": "2026-12-03T00:41:20.205Z",
+  "updatedAt": "2026-12-03T00:56:19.872Z",
   "shopsOpen": false,
   "comfort": {
     "min": 18,
